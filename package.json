@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@types/formidable": "^3.5.1",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "next": "^16.4.4",
     "tinacms": "^3.15.1",
     "typescript": "^7.0.2",
